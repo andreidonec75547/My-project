@@ -3,3 +3,41 @@
     padding: 0;
     box-sizing: border-box;
 }
+
+body {
+    background-image: url('https://avatars.mds.yandex.net/i?id=4f63ea1891903f38f4b8e94685b253bd14d3c707_l-9859359-images-thumbs&ref=rim&n=13&w=450&h=800');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+h1 {
+    color: white;
+    text-align: center;
+}
+
+h2 {
+    color: white;
+    text-align: center;
+}
+
+h3 {
+    color: white;
+    text-align: center;
+}
+
+p {
+    color: white;
+    text-align: center;
+}
+
+.general {
+    padding-top: 2%;
+}
+
+.heading1 {
+    padding: 0% 5% 1% 5%;
+}
+
+.heading2 {
+    padding: 1% 10% 1% 10%;
+}
