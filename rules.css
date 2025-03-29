@@ -27,7 +27,7 @@ h3 {
 
 p {
     color: white;
-    text-align: center;
+    text-align: left;
 }
 
 .general {
@@ -40,4 +40,79 @@ p {
 
 .heading2 {
     padding: 1% 10% 1% 10%;
+}
+
+.block1 {
+    padding: 2%;
+    display: flex;
+    flex-basis: content;
+}
+
+.color1 {
+    width: 1%;
+    background-color: gold;
+}
+
+.colorblock1 {
+    width: 98%;
+}
+
+.block2 {
+    padding: 2%;
+    display: flex;
+    flex-basis: content;
+}
+
+.color2 {
+    width: 1%;
+    background-color: gold;
+}
+
+.colorblock2 {
+    width: 98%;
+}
+
+.block3 {
+    padding: 2%;
+    display: flex;
+    flex-basis: content;
+}
+
+.color3 {
+    width: 1%;
+    background-color: gold;
+}
+
+.colorblock3 {
+    width: 98%;
+}
+
+.block4 {
+    padding: 2%;
+    display: flex;
+    flex-basis: content;
+}
+
+.color4 {
+    width: 1%;
+    background-color: gold;
+}
+
+.colorblock4 {
+    width: 98%;
+}
+
+.block5 {
+    padding: 2%;
+    display: flex;
+    flex-basis: content;
+}
+
+.color5 {
+    width: 1%;
+    background-color: gold;
+}
+
+.colorblock5 {
+    width: 98%;
 }
