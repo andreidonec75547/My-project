@@ -40,4 +40,12 @@ while i < l:
      result = t1 / (0.57829 * pesul)
      res.append(result)
 
-print(res)
+sum = 0
+
+for i in res:
+     sum += i
+
+col_len = len(res)
+
+sr = sum / col_len
+print(sr)
