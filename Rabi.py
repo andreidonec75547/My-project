@@ -37,7 +37,7 @@ while i < l:
      t1 = t[i]
      N = p[i]
      pesul = math.log(N, 10)
-     result = t1 / (0.57829 * pesul)
+     result = t1 / (0.486 * pesul)
      res.append(result)
 
 sum = 0
@@ -47,5 +47,5 @@ for i in res:
 
 col_len = len(res)
 
-sr = sum / col_len
+sr = (sum / col_len) * 2
 print(sr)
