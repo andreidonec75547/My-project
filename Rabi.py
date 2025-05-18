@@ -37,7 +37,7 @@ while i < l:
      t1 = t[i]
      N = p[i]
      pesul = math.log(N, 10)
-     result = t1 / (0.486 * pesul)
+     result = t1 / (7105.242068148456 * pesul)
      res.append(result)
 
 sum = 0
