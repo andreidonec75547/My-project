@@ -31,4 +31,4 @@ const elements = (<div className="name">
 
 const app = document.getElementById("app")
 
-ReactDOM.render(elements, app)
+ReactDOM.render(elements, app) // ReactDOM старый способ, сейчас вместо него используют import { createRoot } from "react-dom/client"; 'для React js 19.1.0'
