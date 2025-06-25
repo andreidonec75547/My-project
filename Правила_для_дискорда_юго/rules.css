@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url('https://avatars.mds.yandex.net/i?id=4f63ea1891903f38f4b8e94685b253bd14d3c707_l-9859359-images-thumbs&ref=rim&n=13&w=450&h=800');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+a {
+    color: red;
+}
+
+h1 {
+    color: white;
+    text-align: center;
+}
+
+h2 {
+    color: white;
+    text-align: center;
+}
+
+h3 {
+    color: white;
+    text-align: center;
+}
+
+p {
+    color: white;
+    text-align: left;
+}
+
+.general {
+    padding-top: 2%;
+}
+
+.heading1 {
+    padding: 0% 5% 1% 5%;
+}
+
+.heading2 {
+    padding: 1% 10% 1% 10%;
+}
+
+.block1 {
+    padding: 2%;
+    display: flex;
+    flex-basis: content;
+}
+
+.color1 {
+    width: 1%;
+    background-color: gold;
+}
+
+.colorblock1 {
+    width: 98%;
+}
+
+.block2 {
+    padding: 2%;
+    display: flex;
+    flex-basis: content;
+}
+
+.color2 {
+    width: 1%;
+    background-color: gold;
+}
+
+.colorblock2 {
+    width: 98%;
+}
+
+.block3 {
+    padding: 2%;
+    display: flex;
+    flex-basis: content;
+}
+
+.color3 {
+    width: 1%;
+    background-color: gold;
+}
+
+.colorblock3 {
+    width: 98%;
+}
+
+.block4 {
+    padding: 2%;
+    display: flex;
+    flex-basis: content;
+}
+
+.color4 {
+    width: 1%;
+    background-color: gold;
+}
+
+.colorblock4 {
+    width: 98%;
+}
+
+.block5 {
+    padding: 2%;
+    display: flex;
+    flex-basis: content;
+}
+
+.color5 {
+    width: 1%;
+    background-color: gold;
+}
+
+.colorblock5 {
+    width: 98%;
+}
