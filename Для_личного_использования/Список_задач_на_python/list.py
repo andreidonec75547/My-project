@@ -16,7 +16,7 @@ list_of_completed_tasks = [
 ]
 
 the_list_if_there_is_time = [
-
+    'Постирать веши'
 ]
 
 n = 0
@@ -27,6 +27,15 @@ while n < len(list_of_completed_tasks):
         for ls in list_of_completed_tasks:
             if tl == ls:
                 task_list.remove(tl)
+                
+k = 0
+
+while k < len(list_of_completed_tasks):
+    k += 1
+    for tlitit in the_list_if_there_is_time:
+        for ls in list_of_completed_tasks:
+            if tlitit == ls:
+                the_list_if_there_is_time.remove(tlitit)
 
 i = 0
 
