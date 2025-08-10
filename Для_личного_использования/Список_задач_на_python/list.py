@@ -1,16 +1,32 @@
 task_list = [
+    'Помыть посуду',
     'Умыться',
-    'Покушать'
+    'Создать код на python для списка дел',
+    'Поучиться',
+    'Приготовить покушать',
+    'Научка',
+    'Что-то своё(запись идей и их реализация)',
+    'Почитать книгу'
 ]
 
 list_of_completed_tasks = [
-    'Встать',
-    'Выпить коффе'
+    'Помыть посуду',
+    'Умыться',
+    'Создать код на python для списка дел'
 ]
 
 the_list_if_there_is_time = [
 
 ]
+
+n = 0
+
+while n < len(list_of_completed_tasks):
+    n += 1
+    for tl in task_list:
+        for ls in list_of_completed_tasks:
+            if tl == ls:
+                task_list.remove(tl)
 
 i = 0
 
