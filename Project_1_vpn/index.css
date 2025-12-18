@@ -4,7 +4,15 @@
 }
 
 .cap {
+    display: flex;
+    justify-content: flex-end;
     background-color: blue;
+}
+
+.cap_h1 {
+    margin: 15px 60% 15px 0px;
+    padding: 0px 20px 10px 20px;
+    color: aliceblue;
 }
 
 .button_1 {
