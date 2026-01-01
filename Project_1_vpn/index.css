@@ -41,13 +41,8 @@
     text-align: center;
 }
 
-ol {
-    margin: 5px;
-    padding: 0 0 0 40px;
-}
-
-li {
-    margin: 15px;
+.block_price {
+    padding: 5% 0 5% 0;
 }
 
 .block_price_h {
@@ -56,7 +51,7 @@ li {
 }
 
 .block_price_list {
-    padding: 0% 20% 0% 20%;
+    padding: 0% 20% 1% 20%;
     display: flex;
     justify-content: center;
 }
@@ -87,4 +82,28 @@ li {
     margin-top: 15px;
     width: 100%;
     max-width: 200px;
+}
+
+.basement {
+    display: flex;
+    flex-direction: row;
+    border: 1px solid white;
+    background-color: black;
+    color: white;
+    height: 100%;
+    padding: 1%;
+}
+
+.basement_1 {
+    border: 1px solid white;
+    width: 50%;
+    padding: 1%;
+    margin: 0 1% 0 0;
+}
+
+.basement_2 {
+    border: 1px solid white;
+    width: 50%;
+    padding: 1%;
+    margin: 0 0 0 1%;
 }
