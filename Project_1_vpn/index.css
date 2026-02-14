@@ -4,16 +4,20 @@
     padding: 0;
 }
 
+body {
+    background-color: #0B1E33;
+}
+
 .cap {
     display: flex;
     justify-content: flex-end;
-    background-color: blue;
+    background: linear-gradient(145deg, #14173b, #0b0f2b);
 }
 
 .cap_h1 {
     margin: 15px 60% 15px 0px;
     padding: 0px 20px 10px 20px;
-    color: aliceblue;
+    color: #ffffff;
 }
 
 .button_1 {
@@ -32,13 +36,15 @@
 
 .block_info {
     padding: 5px 2% 10px 2%;
-    background-color: #bbbbbb;
-    color: black;
+    background-color: #152A40;
+    color: #E0E7FF;
+    font-size: 20px;
 }
 
 .block_info_h {
     margin: 0 0 15px 0;
     text-align: center;
+    color: #ffffff;
 }
 
 .info_ol {
@@ -47,11 +53,13 @@
 
 .block_price {
     padding: 5% 0 5% 0;
+    font-size: 17px;
 }
 
 .block_price_h {
     margin: 0 0 30px 0;
     text-align: center;
+    color: #ffffff;
 }
 
 .block_price_list {
@@ -63,15 +71,19 @@
 .price {
     display: flex;
     flex-direction: column;
-    border: 1px solid #1028767a;
+    border: 1px solid #152A40;
     padding: 20px;
     width: 20%;
     height: 400px;
     max-height: 50%;
-    margin: 0% 2% 0% 0%;
-    background-color: orange;
+    margin: 0% 4% 0% 0%;
+    background: rgba(255, 255, 255, 0.05);
     text-align: center;
-    border-radius: 10%;
+    border-radius: 10px;
+}
+
+.price_h {
+    color: #ffffff;
 }
 
 .price_text {
@@ -84,6 +96,7 @@
 
 .price_text-txt {
     padding-top: 4%;
+    color: #E0E7FF;
 }
 
 .price_button_1-1 {
@@ -95,7 +108,7 @@
 }
 
 .price_button_1 {
-    background: #007bff;
+    background: #3B82F6;
     color: white;
     border: none;
     padding: 12px 24px;
