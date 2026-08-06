@@ -1,0 +1,145 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #0B1E33;
+}
+
+.cap {
+    display: flex;
+    justify-content: flex-end;
+    background: linear-gradient(145deg, #14173b, #0b0f2b);
+}
+
+.cap_h1 {
+    margin: 15px 60% 15px 0px;
+    padding: 0px 20px 10px 20px;
+    color: #ffffff;
+}
+
+.button_1 {
+    margin: 15px 10px 15px 20px;
+    padding: 10px 20px 10px 20px;
+    border-top-left-radius: 45%;
+    border-bottom-right-radius: 45%;
+}
+
+.button_2 {
+    margin: 15px 20px 15px 10px;
+    padding: 10px 20px 10px 20px;
+    border-top-left-radius: 35%;
+    border-bottom-right-radius: 35%;
+}
+
+.block_info {
+    padding: 5px 2% 10px 2%;
+    background-color: #152A40;
+    color: #E0E7FF;
+    font-size: 20px;
+}
+
+.block_info_h {
+    margin: 0 0 15px 0;
+    text-align: center;
+    color: #ffffff;
+}
+
+.info_ol {
+    padding: 5px 0 5px 3%;
+}
+
+.block_price {
+    padding: 5% 0 5% 0;
+    font-size: 17px;
+}
+
+.block_price_h {
+    margin: 0 0 30px 0;
+    text-align: center;
+    color: #ffffff;
+}
+
+.block_price_list {
+    padding: 0% 10% 0% 10%;
+    display: flex;
+    justify-content: center;
+}
+
+.price {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #152A40;
+    padding: 20px;
+    width: 20%;
+    height: 400px;
+    max-height: 50%;
+    margin: 0% 4% 0% 0%;
+    background: rgba(255, 255, 255, 0.05);
+    text-align: center;
+    border-radius: 10px;
+}
+
+.price_h {
+    color: #ffffff;
+}
+
+.price_text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+     height: 70%;
+}
+
+.price_text-txt {
+    padding-top: 4%;
+    color: #E0E7FF;
+}
+
+.price_button_1-1 {
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    justify-content: space-between;
+    height: 30%;
+}
+
+.price_button_1 {
+    background: #3B82F6;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 15px;
+    width: 100%;
+    max-width: 200px;
+}
+
+.basement {
+    display: flex;
+    flex-direction: row;
+    border: 1px solid white;
+    background-color: black;
+    color: white;
+    height: 100%;
+    padding: 1%;
+}
+
+.basement_1 {
+    border: 1px solid white;
+    width: 50%;
+    padding: 1%;
+    margin: 0 1% 0 0;
+}
+
+.basement_2 {
+    border: 1px solid white;
+    width: 50%;
+    padding: 1%;
+    margin: 0 0 0 1%;
+}
